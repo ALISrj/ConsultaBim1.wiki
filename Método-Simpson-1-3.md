@@ -1,1 +1,1 @@
-a
+Simpson 1/3 es un método numérico para aproximar el valor de integrales definidas. Se basa en aproximar la función a integrar mediante un polinomio de segundo grado entre cada par de puntos de evaluación.

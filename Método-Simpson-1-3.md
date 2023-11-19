@@ -113,3 +113,4 @@ val f7: Double => Double = (x: Double) => ( 1 / (1+Math.pow(x,2)))
 val rt7: Double = integracion(f7,0,1)
 // val rt7: Double = 0.7833333333333333
 ```
+# Error

@@ -114,3 +114,10 @@ val rt7: Double = integracion(f7,0,1)
 // val rt7: Double = 0.7833333333333333
 ```
 # Error
+
+Este método nos sirve para **aproximar** integrales definidas, por lo tanto siempre tendrá un margen de error en la aporximación. A continuación vamos a generar una función que nos calcule el error de aproximación.
+```scala
+def error(esperado:Double, recibido:Double): Double =
+  Math.abs(esperado-recibido)
+```
+Esta función recibe dos parámetros `esperado:Double` de tipo Double y `recibido:Double` de tipo Double, que son: el valor que esperamos y la aproximación que recibimos. Devuelve un valor tipo Double que es el valor absoluto de la diferencia de ambos parámetros.

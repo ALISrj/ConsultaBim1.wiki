@@ -120,4 +120,39 @@ Este método nos sirve para **aproximar** integrales definidas, por lo tanto sie
 def error(esperado:Double, recibido:Double): Double =
   Math.abs(esperado-recibido)
 ```
-Esta función recibe dos parámetros `esperado:Double` de tipo Double y `recibido:Double` de tipo Double, que son: el valor que esperamos y la aproximación que recibimos. Devuelve un valor tipo Double que es el valor absoluto de la diferencia de ambos parámetros.
+Esta función recibe dos parámetros `esperado:Double` de tipo Double y `recibido:Double` de tipo Double, que son: el valor que esperamos y la aproximación que recibimos. Devuelve un valor tipo Double que es el valor absoluto de la diferencia de ambos parámetros. Vamos a calcular el error de cada aproximación.
+* Aproximación 1
+```scala
+error(rt1,7.33)
+// val res0: Double = 0.0033333333333329662
+```
+* Aproximación 2
+```scala
+error(rt2,8)
+// val res1: Double = 0.0
+```
+* Aproximación 3
+```scala
+error(rt3, 4.66)
+// val res2: Double = 0.006666666666666821
+```
+* Aproximación 4
+```scala
+error(rt4, 1.09999)
+// val res3: Double = 9.999999999843467E-6
+```
+* Aproximación 5
+```scala
+error(rt5, 1.71886)
+// val res4: Double = 1.1518765927753805E-6
+```
+* Aproximación 6
+```scala
+error(rt6,0.828848)
+// val res5: Double = 8.508162421261289E-7
+```
+* Aproximación 7
+```scala
+error(rt7, 0.783333 )
+// val res6: Double = 3.33333333379926E-7
+```

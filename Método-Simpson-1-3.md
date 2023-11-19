@@ -77,3 +77,39 @@ val f3: Double => Double = (x: Double) => x + 2*Math.pow(x,2) - Math.pow(x,3) + 
 val rt3: Double = integracion(f3,-1,1)
 // val rt3: Double = 4.666666666666667
 ```
+4. Función 4
+```math
+I\:=\:\int _1^2\frac{2x+1}{x^2+x}dx
+```
+```scala
+val f4: Double => Double = (x: Double) => ( (2*x+1) / (Math.pow(x,2)+x) )
+val rt4: Double = integracion(f4,1,2)
+// val rt4: Double = 1.0999999999999999
+```
+5. Función 5
+```math
+I\:=\:\int _0^1e^xdx
+```
+```scala
+val f5: Double => Double = (x: Double) =>  Math.pow(Math.E,x)
+val rt5: Double = integracion(f5,0,1)
+// val rt5: Double = 1.7188611518765928
+```
+6. Función 6
+```math
+I\:=\:\int _2^3\frac{1}{\sqrt{x-1}}dx
+```
+```scala
+val f6: Double => Double = (x: Double) => ( 1 / (Math.sqrt(x-1)) )
+val rt6: Double = integracion(f6,2,3)
+// val rt6: Double = 0.8288488508162422
+```
+7. Función 7 
+```math
+I\:=\:\int _0^1\frac{1}{1+x^2}dx
+```
+```scala
+val f7: Double => Double = (x: Double) => ( 1 / (1+Math.pow(x,2)))
+val rt7: Double = integracion(f7,0,1)
+// val rt7: Double = 0.7833333333333333
+```

@@ -123,36 +123,43 @@ def error(esperado:Double, recibido:Double): Double =
 Esta función recibe dos parámetros `esperado:Double` de tipo Double y `recibido:Double` de tipo Double, que son: el valor que esperamos y la aproximación que recibimos. Devuelve un valor tipo Double que es el valor absoluto de la diferencia de ambos parámetros. Vamos a calcular el error de cada aproximación.
 * Aproximación 1
 ```scala
+// val rt1: Double = 7.333333333333333
 error(7.33,rt1)
 // val res0: Double = 0.0033333333333329662
 ```
 * Aproximación 2
 ```scala
+// val rt2: Double = 8.0
 error(8,rt2)
 // val res1: Double = 0.0
 ```
 * Aproximación 3
 ```scala
+// val rt3: Double = 4.666666666666667
 error(3.33, rt3)
 // val res2: Double = 1.336666666666667
 ```
 * Aproximación 4
 ```scala
+// val rt4: Double = 1.0999999999999999
 error(1.09861,rt4)
 // val res3: Double = 0.0013899999999997803
 ```
 * Aproximación 5
 ```scala
+// val rt5: Double = 1.7188611518765928
 error(1.71828,rt5)
 // val res4: Double = 5.811518765928003E-4
 ```
 * Aproximación 6
 ```scala
+// val rt6: Double = 0.8288488508162422
 error(0.828427,rt6)
 // val res5: Double = 4.2185081624213083E-4
 ```
 * Aproximación 7
 ```scala
+// val rt7: Double = 0.7833333333333333
 error(0.785398,rt7 )
 // val res6: Double = 0.0020646666666667146
 ```

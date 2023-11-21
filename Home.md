@@ -44,11 +44,6 @@ inferior: Double
 # Pruebas
 
 Ahora vamos a usar nuestra función en algunas funciones definidas.
-```scala
-def integracion(f: Double => Double, superior: Double, inferior: Double): Double =
-  val media:Double = (superior + inferior) / 2
-  (inferior - superior) * ((f(superior) + 4 * f(media) + f(inferior)) / 6)
-```
 
 1. Función 1
 ```math

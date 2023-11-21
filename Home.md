@@ -23,9 +23,9 @@ La principal característica de este método de integración es que evalúa la f
 
 Para aplicar este método numérico en Scala, he definido la siguiente función llamada _integración_.
 ```scala
-def integracion(f: Double => Double, superior: Double, inferior: Double): Double =
+def integracion(f: Double => Double, inferior: Double, superior: Double): Double =
   val media:Double = (superior + inferior) / 2
-  (inferior - superior) * ((f(superior) + 4 * f(media) + f(inferior)) / 6)
+  (superior - inferior) * ((f(inferior) + 4 * f(media) + f(superior)) / 6)
 ```
 Esta función al ser llamada va a retornar una valor de tipo Double y tiene como parámetros:
 1. Una función que recibe un valor de tipo double y devuelve un valor de tipo double. Es la función que vamos a integrar.
